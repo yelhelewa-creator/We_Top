@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>أوائل الطلاب – مدرسة WE للتكنولوجيا التطبيقية بكفر الشيخ</title>
+<title>أوائل الطلاب في الامتحان التكويني الأول 2026 – مدرسة WE للتكنولوجيا التطبيقية بكفر الشيخ</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8F%86%3C/text%3E%3C/svg%3E">
-<meta name="description" content="لوحة شرف الأوائل – مدرسة WE للتكنولوجيا التطبيقية بكفر الشيخ">
+<meta name="description" content="لوحة شرف الأوائل في الامتحان التكويني الأول اكتوبر 2026 – مدرسة WE للتكنولوجيا التطبيقية بكفر الشيخ">
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f5f7fb;--card:#fff;--tx:#0f1b2d;--mu:#64748b;--bd:#e3e8f0;--pr:#1f3a5f;--ac:#2f6fed;--g:#e8b923;--s:#a9b4c2;--b:#cd7f32;
@@ -87,7 +87,7 @@ header{background:radial-gradient(circle at 15% 20%,rgba(255,255,255,.14),transp
 <header><button id="theme" aria-label="تبديل الوضع">🌙</button>
 <h1>🏆 مدرسة WE للتكنولوجيا التطبيقية بكفر الشيخ</h1>
 <p id="sub"></p><span class="date" id="date"></span></header>
-<section id="home"><h2 class="ht">اختر صفك الدراسي</h2><p class="hs">اضغط على صفك لعرض الأوائل في كل تخصص</p><div class="gcs" id="gcs"></div></section>
+<section id="home"><h2 class="ht">اختر صفك الدراسي</h2><p class="hs">اضغط على صفك لعرض الأوائل في كل تخصص في الامتحان التكويني الأول 2026</p><div class="gcs" id="gcs"></div></section>
 <section id="board" hidden><a class="back" href="#">→ الرئيسية</a>
 <div class="tabs sub" id="st"></div>
 <main id="out"></main></section>
@@ -119,7 +119,7 @@ function groups(){const m=new Map();DATA.forEach(r=>{if(!m.has(r[0]))m.set(r[0],
 function render(){const m=groups(),keys=[...m.keys()],i=gi();
 $('date').textContent=new Intl.DateTimeFormat('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
 const home=i<0||i>=keys.length;$('home').hidden=!home;$('board').hidden=home;
-if(home){$('sub').textContent='بوابة لوحة شرف الأوائل';
+if(home){$('sub').textContent=' بوابة لوحة شرف الأوائل للامتحان التكويني الأول 2026';
 $('gcs').innerHTML=keys.map((g,k)=>{const n=m.get(g).size;return `<a class="gc c${k%3}" href="#grade${k+1}"><div class="num">${AR(k+1)}</div><h3>الصف ${esc(g)} الثانوي</h3><p>${n>1?AR(n)+' تخصصات':'تخصص عام'} · أول ${AR(10)} طلاب</p><span class="go">عرض الأوائل ←</span></a>`}).join('');
 $('stat').textContent=live?'🟢 البيانات محدّثة مباشرة':'📄 نسخة محفوظة داخل الصفحة'+why;return}
 if(G!==keys[i]){G=keys[i];S=null}$('sub').textContent='لوحة شرف الأوائل – الصف '+G+' الثانوي';
