@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أوائل الطلاب – مدرسة WE للتكنولوجيا التطبيقية بكفر الشيخ</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8F%86%3C/text%3E%3C/svg%3E">
+<meta name="description" content="لوحة شرف الأوائل – مدرسة WE للتكنولوجيا التطبيقية بكفر الشيخ">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fb;--card:#fff;--tx:#0f1b2d;--mu:#64748b;--bd:#e3e8f0;--pr:#1f3a5f;--ac:#2f6fed;--g:#e8b923;--s:#a9b4c2;--b:#cd7f32;
+--diam:#0ea5e9;--gold:#d99a00;--silv:#7c8a9a;--bron:#b4651f;--chal:#e11d48;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--card:#131c2e;--tx:#eaf0fa;--mu:#94a3b8;--bd:#22304a;--pr:#7aa7ff;--ac:#5b8def;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1220;--card:#131c2e;--tx:#eaf0fa;--mu:#94a3b8;--bd:#22304a;--pr:#7aa7ff;--ac:#5b8def;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.6}
+.wrap{max-width:980px;margin:0 auto;padding:16px}
+header{background:linear-gradient(135deg,#1f3a5f,#2f6fed);color:#fff;border-radius:20px;padding:26px 20px;text-align:center;position:relative}
+header h1{margin:0;font-size:clamp(20px,4.4vw,32px);font-weight:800}
+header p{margin:6px 0 0;opacity:.9;font-size:clamp(13px,2.6vw,16px)}
+#theme{position:absolute;top:12px;left:12px;border:0;background:rgba(255,255,255,.2);color:#fff;border-radius:12px;padding:6px 10px;font-size:18px;cursor:pointer}
+header{background:radial-gradient(circle at 15% 20%,rgba(255,255,255,.14),transparent 40%),radial-gradient(circle at 85% 80%,rgba(14,165,233,.35),transparent 45%),linear-gradient(135deg,#142c4c,#2f6fed);border-bottom:4px solid var(--g)}
+.date{display:inline-block;margin-top:12px;background:rgba(255,255,255,.16);padding:3px 14px;border-radius:99px;font-size:13px}
+.ht{text-align:center;font-size:clamp(22px,5vw,30px);font-weight:800;margin:30px 0 4px;color:var(--pr)}
+.hs{text-align:center;color:var(--mu);margin:0 0 24px}
+.gcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.gc{--a:#0ea5e9;position:relative;display:block;text-decoration:none;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:24px;padding:28px 18px 22px;text-align:center;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.gc.c1{--a:#d99a00}.gc.c2{--a:#8b5cf6}
+.gc::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--a)}
+.gc::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0,var(--a),transparent 60%);opacity:.1;pointer-events:none}
+.gc:hover,.gc:focus-visible{transform:translateY(-6px);box-shadow:0 18px 38px -14px var(--a);outline:none}
+.num{width:74px;height:74px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-size:34px;font-weight:800;color:#fff;background:var(--a);box-shadow:0 0 0 8px color-mix(in srgb,var(--a) 20%,transparent)}
+.gc h3{margin:0;font-size:20px;font-weight:800}.gc p{margin:6px 0 16px;color:var(--mu);font-size:14px}
+.go{display:inline-block;font-weight:700;color:var(--a);border:1.5px solid var(--a);border-radius:99px;padding:5px 18px;font-size:14px}
+.gc:hover .go{background:var(--a);color:#fff}
+.back{display:inline-block;margin:18px 0 0;color:var(--ac);font-weight:700;text-decoration:none}
+.tabs{display:flex;gap:8px;margin:18px 0 10px;overflow-x:auto;padding-bottom:4px}
+.tab{flex:1 0 auto;border:1px solid var(--bd);background:var(--card);color:var(--tx);font:700 16px 'Cairo',Tahoma,sans-serif;padding:10px 18px;border-radius:14px;cursor:pointer;white-space:nowrap}
+.tab.on{background:var(--pr);color:#fff;border-color:var(--pr)}
+.sub .tab{font-size:14px;padding:7px 14px;font-weight:600}
+.sub .tab.on{background:var(--ac);border-color:var(--ac)}
+.podium{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:end;margin:22px 0 18px}
+.pd{background:var(--card);border:1px solid var(--bd);border-radius:18px;padding:14px 8px;text-align:center;position:relative;display:flex;flex-direction:column;justify-content:flex-end}
+.pd.p1{min-height:230px;border-top:5px solid var(--g)}.pd.p2{min-height:195px;border-top:5px solid var(--s)}.pd.p3{min-height:175px;border-top:5px solid var(--b)}
+.medal{width:44px;height:44px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff}
+.p1 .medal{background:var(--g);width:54px;height:54px;font-size:24px}.p2 .medal{background:var(--s)}.p3 .medal{background:var(--b)}
+.nm{font-weight:700;font-size:clamp(12px,2.8vw,16px);line-height:1.4;word-break:break-word}
+.pc{font-weight:800;font-size:clamp(18px,4vw,26px);color:var(--ac);margin-top:6px}
+.zone{display:inline-block;font-size:11px;font-weight:700;padding:2px 9px;border-radius:99px;margin-top:6px;color:#fff}
+.z-diam{background:var(--diam)}.z-gold{background:var(--gold)}.z-silv{background:var(--silv)}.z-bron{background:var(--bron)}.z-chal{background:var(--chal)}
+.list{display:grid;gap:10px}
+.row{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:12px 14px}
+.rk{flex:0 0 38px;height:38px;border-radius:12px;background:var(--bg);display:grid;place-items:center;font-weight:800;color:var(--pr)}
+.inf{flex:1;min-width:0}
+.bar{height:7px;background:var(--bg);border-radius:9px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--diam));border-radius:9px}
+.rp{font-weight:800;color:var(--ac);min-width:62px;text-align:left}
+.st{text-align:center;color:var(--mu);font-size:12px;margin:22px 0 8px}
+@media(max-width:520px){.row{padding:10px}.zone{display:none}.row .zone{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><button id="theme" aria-label="تبديل الوضع">🌙</button>
+<h1>🏆 مدرسة WE للتكنولوجيا التطبيقية بكفر الشيخ</h1>
+<p id="sub"></p><span class="date" id="date"></span></header>
+<section id="home"><h2 class="ht">اختر صفك الدراسي</h2><p class="hs">اضغط على صفك لعرض العشرة الأوائل في كل تخصص</p><div class="gcs" id="gcs"></div></section>
+<section id="board" hidden><a class="back" href="#">→ الرئيسية</a>
+<div class="tabs sub" id="st"></div>
+<main id="out"></main></section>
+<div class="st" id="stat"></div>
+</div>
+<script>
+const SHEET_ID='1J7M0jlIL1Y425G6W8dElegyaf44F2N02XJMFmNxrTPA',SHEET_NAME='Sheet1';
+let DATA=[["الأول","عام",1,"منه صبرى ابراهيم احمد المسيرى",0.975,"المنطقة الماسية"],["الأول","عام",2,"سهيله احمد عبد المنصف ابراهيم سامى",0.96625,"المنطقة الماسية"],["الأول","عام",3,"يوسف محمد فوزى عبدالحميد",0.955,"المنطقة الماسية"],["الأول","عام",4,"اياد باسم السيد محمود عجوه",0.944271,"المنطقة الذهبية"],["الأول","عام",5,"مريم سعد ميخائيل خلة رميس",0.941875,"المنطقة الذهبية"],["الأول","عام",6,"رقيه مصباح قطب حمدين يوسف",0.941302,"المنطقة الذهبية"],["الأول","عام",7,"الزهراء الشناوي علي مصطفى حجاج",0.940469,"المنطقة الذهبية"],["الأول","عام",8,"محمد حسان عبدالله محمد محمد",0.940052,"المنطقة الذهبية"],["الأول","عام",9,"اياد محمد محمد عبدالرحمن سنبل",0.936562,"المنطقة الذهبية"],["الأول","عام",10,"روان سامي ماهر ابراهيم عبد الشفيع",0.934583,"المنطقة الذهبية"],["الثاني","الذكاء الاصطناعي",1,"مريم محمد عباس محمد حسن",0.981111,"المنطقة الماسية"],["الثاني","الذكاء الاصطناعي",2,"روداينا عبد الصمد عبدالرازق عبدالله",0.962778,"المنطقة الماسية"],["الثاني","الذكاء الاصطناعي",3,"ملك السيد مصطفى محمد ابوزيد",0.959931,"المنطقة الماسية"],["الثاني","الذكاء الاصطناعي",4,"رزق رضا رزق بدير المهيلي",0.949931,"المنطقة الذهبية"],["الثاني","الذكاء الاصطناعي",5,"امل وليد جمال رجب سليمان",0.948264,"المنطقة الذهبية"],["الثاني","الذكاء الاصطناعي",6,"ملك انور مصطفى عبدالحميد المحلاوي",0.941736,"المنطقة الذهبية"],["الثاني","الذكاء الاصطناعي",7,"روان محمد رمضان فهمي جاد",0.935625,"المنطقة الذهبية"],["الثاني","الذكاء الاصطناعي",8,"ايمان مختار عبدالواحد عبد الله الجبالي",0.929931,"المنطقة الذهبية"],["الثاني","الذكاء الاصطناعي",9,"حبيبه محمد صبري ابراهيم السطوحي",0.903333,"المنطقة الذهبية"],["الثاني","الذكاء الاصطناعي",10,"محمد حماده ذكي محمود ابراهيم",0.894097,"المنطقة الذهبية"],["الثاني","تطوير مواقع وبرمجيات",1,"يحي كمال محمد بسيوني عبده",0.989444,"المنطقة الماسية"],["الثاني","تطوير مواقع وبرمجيات",2,"عبدالرحمن محمد فتحي سعد عطا",0.975556,"المنطقة الماسية"],["الثاني","تطوير مواقع وبرمجيات",3,"اسماء فريد السيد الشوادفي دياب",0.96375,"المنطقة الماسية"],["الثاني","تطوير مواقع وبرمجيات",4,"حماده بدوي مصطفى قطب السيد عيسى",0.951181,"المنطقة الماسية"],["الثاني","تطوير مواقع وبرمجيات",5,"روضة منصور محمد الشرنوبي كيلاني",0.945972,"المنطقة الذهبية"],["الثاني","تطوير مواقع وبرمجيات",6,"ايمان حماده اسماعيل سيد احمد جادالله",0.920278,"المنطقة الذهبية"],["الثاني","تطوير مواقع وبرمجيات",7,"جنه عبد المجيد زكي فتح الله زكي فتح الله",0.915833,"المنطقة الذهبية"],["الثاني","تطوير مواقع وبرمجيات",8,"محمد فوزي طه عثمان الماريه",0.912431,"المنطقة الذهبية"],["الثاني","تطوير مواقع وبرمجيات",9,"محمد هيثم رمضان علي السيد",0.909653,"المنطقة الذهبية"],["الثاني","تطوير مواقع وبرمجيات",10,"اسماء على عبد المنعم محمد الطناحي",0.894653,"المنطقة الذهبية"],["الثاني","الشبكات وأمن المعلومات",1,"شهد احمد عبدالعزيز ابواليزيد الجوهري",0.973819,"المنطقة الماسية"],["الثاني","الشبكات وأمن المعلومات",2,"احمد السعيد ابراهيم ابواليزيد ابراهيم ابوجندي",0.966111,"المنطقة الماسية"],["الثاني","الشبكات وأمن المعلومات",3,"ملك اسماعيل على اسماعيل النشرتي",0.953333,"المنطقة الماسية"],["الثاني","الشبكات وأمن المعلومات",4,"اشواق السعيد عامر حسن عامر",0.945694,"المنطقة الذهبية"],["الثاني","الشبكات وأمن المعلومات",5,"سلمى سمير محمد احمد قاسم",0.943125,"المنطقة الذهبية"],["الثاني","الشبكات وأمن المعلومات",6,"رحمه طارق علي حسن عبدالجواد",0.941806,"المنطقة الذهبية"],["الثاني","الشبكات وأمن المعلومات",7,"عبدالرحمن الحسيني فتحي عبدالرحمن الصعيدي",0.927847,"المنطقة الذهبية"],["الثاني","الشبكات وأمن المعلومات",8,"مرام ابراهيم لطفي اسماعيل الديب",0.911458,"المنطقة الذهبية"],["الثاني","الشبكات وأمن المعلومات",9,"يوسف سامح حماده عطيه طاحون",0.910972,"المنطقة الذهبية"],["الثاني","الشبكات وأمن المعلومات",10,"سلمى جميل قاسم عبد المقصود شرف",0.907222,"المنطقة الذهبية"],["الثاني","أنظمة الاتصالات",1,"طلعت ابراهيم ابراهيم محمد الصعيدي",0.960278,"المنطقة الماسية"],["الثاني","أنظمة الاتصالات",2,"ندا السيد راضي غازي سلامه",0.959722,"المنطقة الماسية"],["الثاني","أنظمة الاتصالات",3,"جنه هيثم السيد جمعه حسن هيكل",0.955833,"المنطقة الماسية"],["الثاني","أنظمة الاتصالات",4,"اسماء نظمي عبد المعطي شعبان محمد",0.941111,"المنطقة الذهبية"],["الثاني","أنظمة الاتصالات",5,"ادهم حسن حسن محمد عاصي",0.937778,"المنطقة الذهبية"],["الثاني","أنظمة الاتصالات",5,"سارة عمرو ابراهيم جمال الدين",0.937778,"المنطقة الذهبية"],["الثاني","أنظمة الاتصالات",7,"ملك محمد عبدالكريم عبدالجواد عبدالخالق",0.936667,"المنطقة الذهبية"],["الثاني","أنظمة الاتصالات",8,"ندى السيد محمود يوسف خاطر",0.922847,"المنطقة الذهبية"],["الثاني","أنظمة الاتصالات",9,"نورهان سمير السعيد احمد عبدالله الشهاوي",0.917778,"المنطقة الذهبية"],["الثاني","أنظمة الاتصالات",10,"حسناء فراج محمود حسين فراج",0.916944,"المنطقة الذهبية"],["الثالث","البرمجيات",1,"رحمه موسى احمد موسى على",0.961696,"المنطقة الماسية"],["الثالث","البرمجيات",2,"اسراء عبدالفتاح طلحه محمد شبانه",0.951339,"المنطقة الماسية"],["الثالث","البرمجيات",3,"محمد احمد محمد ابراهيم حسن عامر",0.916071,"المنطقة الذهبية"],["الثالث","البرمجيات",4,"شهد اسماعيل محمد اسماعيل",0.910512,"المنطقة الذهبية"],["الثالث","البرمجيات",5,"زينب السعيد عبد الغني احمد عبد الغني",0.906208,"المنطقة الذهبية"],["الثالث","البرمجيات",6,"روان جمال عبدالله محمد السيد",0.906,"المنطقة الذهبية"],["الثالث","البرمجيات",7,"اسراء حسن محمد حسين حسن",0.894851,"المنطقة الذهبية"],["الثالث","البرمجيات",8,"السيد حمدى احمد عبدالجيد عبدالحليم",0.87831,"المنطقة الذهبية"],["الثالث","البرمجيات",9,"عمر عصام عبده احمد جميز",0.875357,"المنطقة الذهبية"],["الثالث","البرمجيات",10,"سعيد السيد سعيد محمد محمد بركات",0.851762,"المنطقة الذهبية"],["الثالث","الشبكات",1,"شيماء عبد الرحمن محمد عبد الرحمن الشيخ",0.980893,"المنطقة الماسية"],["الثالث","الشبكات",2,"بسنت ماهر فوزي عبدالعزيز درويش",0.958869,"المنطقة الماسية"],["الثالث","الشبكات",3,"مريم محمود مصطفى فتح الله على",0.953214,"المنطقة الماسية"],["الثالث","الشبكات",4,"محمد اسامة خليل قناوى العمروسى",0.934911,"المنطقة الذهبية"],["الثالث","الشبكات",5,"عبدالله محمد عبدالحليم عبدالفتاح",0.932351,"المنطقة الذهبية"],["الثالث","الشبكات",6,"ميسون فتحى عبد الصالحين محمد دردره",0.931786,"المنطقة الذهبية"],["الثالث","الشبكات",7,"اسماء عبدالله صبحي اسماعيل زيدان",0.930476,"المنطقة الذهبية"],["الثالث","الشبكات",8,"نورهان حماده مصطفى قطب السيد عيسى",0.925536,"المنطقة الذهبية"],["الثالث","الشبكات",9,"سلمى خالد ذكريا موسي غازي عسس",0.886845,"المنطقة الذهبية"],["الثالث","الشبكات",10,"محمد رضا سعيد احمد شحمه",0.878452,"المنطقة الذهبية"],["الثالث","الاتصالات",1,"سلوى عبدالخالق محمد عبدالخالق ابوحاح",0.920071,"المنطقة الذهبية"],["الثالث","الاتصالات",2,"ملك حماده محمد حسينى محمد ابوالسعود",0.899482,"المنطقة الذهبية"],["الثالث","الاتصالات",3,"بسمله جلال عبد الله محمد يوسف خليفة",0.897345,"المنطقة الذهبية"],["الثالث","الاتصالات",4,"ميار صابر علي علي شلبي",0.850637,"المنطقة الذهبية"],["الثالث","الاتصالات",5,"هبه محمد محمد على فهمى العتيقى",0.850375,"المنطقة الذهبية"],["الثالث","الاتصالات",6,"دينا جمال محمد على عبدالله",0.82872,"المنطقة الفضية"],["الثالث","الاتصالات",7,"معاذ محمد جمعه محمد شومان",0.761952,"المنطقة الفضية"],["الثالث","الاتصالات",8,"حبيبه كمال سعد ابراهيم الشريف",0.745327,"المنطقة البرونزية"],["الثالث","الاتصالات",9,"عبد الله شريف عبد الله شربف",0.740708,"المنطقة البرونزية"],["الثالث","الاتصالات",10,"دنيا خالد عبدالـله متولى السيد",0.684899,"المنطقة البرونزية"]];
+const $=id=>document.getElementById(id);
+let G=null,S=null,live=false;
+const AR=n=>n.toLocaleString('ar-EG');
+const gi=()=>{const m=/^#grade(\d+)$/.exec(location.hash);return m?+m[1]-1:-1};
+const ZC=z=>/ماسي/.test(z)?'diam':/ذهب/.test(z)?'gold':/فض/.test(z)?'silv':/برونز/.test(z)?'bron':'chal';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function csv(t){const r=[];let c=[],f='',q=false;for(let i=0;i<t.length;i++){const ch=t[i];
+if(q){if(ch=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=ch}
+else if(ch=='"')q=true;else if(ch==','){c.push(f);f=''}else if(ch=='\n'||ch=='\r'){if(ch=='\r'&&t[i+1]=='\n')i++;c.push(f);r.push(c);c=[];f=''}else f+=ch}
+if(f||c.length){c.push(f);r.push(c)}return r}
+function num(v){v=String(v).trim();if(v.endsWith('%'))return parseFloat(v)/100;const n=parseFloat(v.replace(',','.'));return n>1?n/100:n}
+async function load(){try{
+const ctl=new AbortController(),tm=setTimeout(()=>ctl.abort(),6000);
+const res=await fetch('https://docs.google.com/spreadsheets/d/'+SHEET_ID+'/gviz/tq?tqx=out:csv&sheet='+SHEET_NAME,{signal:ctl.signal});clearTimeout(tm);
+if(!res.ok)throw 0;const rows=csv(await res.text()).filter(r=>r.length>=5&&r[0].trim());
+const h=rows[0].map(x=>x.trim()),ix=n=>h.indexOf(n);
+const a=['الصف','التخصص','الترتيب','اسم الطالب','النسبة','منطقة النتيجة'].map(ix);
+if(a.some(i=>i<0))throw 0;
+const d=rows.slice(1).map(r=>[r[a[0]].trim(),r[a[1]].trim(),parseInt(r[a[2]]),r[a[3]].trim(),num(r[a[4]]),(r[a[5]]||'').trim()]).filter(r=>r[3]&&!isNaN(r[4]));
+if(d.length){DATA=d;live=true}}catch(e){}}
+function groups(){const m=new Map();DATA.forEach(r=>{if(!m.has(r[0]))m.set(r[0],new Map());const s=m.get(r[0]);if(!s.has(r[1]))s.set(r[1],[]);s.get(r[1]).push(r)});return m}
+function render(){const m=groups(),keys=[...m.keys()],i=gi();
+$('date').textContent=new Intl.DateTimeFormat('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
+const home=i<0||i>=keys.length;$('home').hidden=!home;$('board').hidden=home;
+if(home){$('sub').textContent='بوابة لوحة شرف الأوائل';
+$('gcs').innerHTML=keys.map((g,k)=>{const n=m.get(g).size;return `<a class="gc c${k%3}" href="#grade${k+1}"><div class="num">${AR(k+1)}</div><h3>الصف ${esc(g)} الثانوي</h3><p>${n>1?AR(n)+' تخصصات':'تخصص عام'} · أول ${AR(10)} طلاب</p><span class="go">عرض الأوائل ←</span></a>`}).join('');
+$('stat').textContent=live?'🟢 البيانات محدّثة مباشرة من Google Sheets':'📄 البيانات من نسخة محفوظة داخل الصفحة';return}
+if(G!==keys[i]){G=keys[i];S=null}$('sub').textContent='لوحة شرف الأوائل – الصف '+G+' الثانوي';
+const specs=[...m.get(G).keys()];if(!S||!specs.includes(S))S=specs[0];
+$('st').innerHTML=specs.length>1?specs.map(s=>`<button class="tab ${s==S?'on':''}" data-s="${esc(s)}">${esc(s)}</button>`).join(''):'';
+const rows=m.get(G).get(S).sort((a,b)=>a[2]-b[2]).slice(0,10);
+const pct=v=>(v*100).toFixed(2)+'%';
+const pod=[1,0,2].filter(i=>rows[i]).map(i=>{const r=rows[i];return `<div class="pd p${i+1}"><div class="medal">${r[2]}</div><div class="nm">${esc(r[3])}</div><div class="pc">${pct(r[4])}</div><div><span class="zone z-${ZC(r[5])}">${esc(r[5])}</span></div></div>`}).join('');
+const list=rows.slice(3).map(r=>`<div class="row"><div class="rk">${r[2]}</div><div class="inf"><div class="nm">${esc(r[3])}</div><div class="bar"><i style="width:${Math.min(100,r[4]*100)}%"></i></div></div><span class="zone z-${ZC(r[5])}">${esc(r[5])}</span><div class="rp">${pct(r[4])}</div></div>`).join('');
+$('out').innerHTML=`<div class="podium">${pod}</div><div class="list">${list}</div>`;
+$('stat').textContent=live?'🟢 البيانات محدّثة مباشرة من Google Sheets':'📄 البيانات من نسخة محفوظة داخل الصفحة'}
+document.addEventListener('click',e=>{const t=e.target.closest('.tab');if(!t)return;if(t.dataset.g){location.hash='grade'+([...groups().keys()].indexOf(t.dataset.g)+1);return}if(t.dataset.s){S=t.dataset.s;render()}});
+$('theme').onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme=='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark';$('theme').textContent=d?'🌙':'☀️'};
+addEventListener('hashchange',()=>{render();scrollTo(0,0)});
+render();load().then(render);
+</script>
+</body></html>
